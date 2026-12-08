@@ -1,0 +1,25 @@
+/*
+ * Scoped Tailwind build for the Compound case study (same pattern as Tebi):
+ * only scans this folder, so nothing leaks into the main site.
+ */
+@import "tailwindcss" source(none);
+@source "./";
+
+@theme {
+  --color-ink: #14171f;
+  --color-paper: #fbfaf7;
+  --color-line: #e5e3dc;
+  --color-muted: #6b6f7a;
+  --color-accent: #2f5bea;
+  --color-good: #1f8a5b;
+  --color-bad: #c2412d;
+  --color-warn: #b7791f;
+}
+
+.compound-root {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  min-height: 100vh;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-feature-settings: "tnum";
+}

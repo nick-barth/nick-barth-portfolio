@@ -1,0 +1,77 @@
+[
+ {
+  "month": "2026-05",
+  "line_item": "paid_search_google_media",
+  "amount_usd": 10000
+ },
+ {
+  "month": "2026-05",
+  "line_item": "agency_retainer",
+  "amount_usd": 6000
+ },
+ {
+  "month": "2026-06",
+  "line_item": "paid_search_google_media",
+  "amount_usd": 10000
+ },
+ {
+  "month": "2026-06",
+  "line_item": "agency_retainer",
+  "amount_usd": 6000
+ },
+ {
+  "month": "2026-07",
+  "line_item": "paid_search_google_media",
+  "amount_usd": 10000
+ },
+ {
+  "month": "2026-07",
+  "line_item": "agency_retainer",
+  "amount_usd": 6000
+ },
+ {
+  "month": "2026-08",
+  "line_item": "paid_search_google_media",
+  "amount_usd": 10000
+ },
+ {
+  "month": "2026-08",
+  "line_item": "paid_social_meta_media",
+  "amount_usd": 15000
+ },
+ {
+  "month": "2026-08",
+  "line_item": "agency_retainer",
+  "amount_usd": 6000
+ },
+ {
+  "month": "2026-09",
+  "line_item": "paid_search_google_media",
+  "amount_usd": 10000
+ },
+ {
+  "month": "2026-09",
+  "line_item": "paid_social_meta_media",
+  "amount_usd": 15000
+ },
+ {
+  "month": "2026-09",
+  "line_item": "agency_retainer",
+  "amount_usd": 6000
+ },
+ {
+  "month": "2026-10",
+  "line_item": "paid_search_google_media",
+  "amount_usd": 10000
+ },
+ {
+  "month": "2026-10",
+  "line_item": "paid_social_meta_media",
+  "amount_usd": 15000
+ },
+ {
+  "month": "2026-10",
+  "line_item": "agency_retainer",
+  "amount_usd": 6000
+ }
+]
