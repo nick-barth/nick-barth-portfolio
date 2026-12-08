@@ -258,6 +258,12 @@ export function Dashboard() {
   const cohLeads = m.leads.filter((l) => cohortSrc === "All" || l.src === cohortSrc);
   const cohRows = COHORTS.map((c) => funnel(m, c, cohLeads.filter((l) => l.cohort === c)));
   const cohTotal = funnel(m, "Total", cohLeads);
+  const fundDays = cohLeads
+    .filter((l) => l.funded && l.funded_date)
+    .map((l) => (Date.parse(l.funded_date!) - Date.parse(l.signup_date)) / 864e5)
+    .sort((x, y) => x - y);
+  const avgFundDays = fundDays.length ? fundDays.reduce((x, y) => x + y, 0) / fundDays.length : 0;
+  const medFundDays = fundDays.length ? fundDays[Math.floor((fundDays.length - 1) / 2)] : 0;
   const maxCohProj = Math.max(...cohRows.map((r) => r.proj), 1);
 
   const tierRows = TIERS.map((t) => funnel(m, t, m.leads.filter((l) => l.tier === t)));
@@ -365,6 +371,15 @@ export function Dashboard() {
                   </option>
                 ))}
               </select>
+              <span className="ml-auto rounded-lg border border-line bg-white px-3 py-1.5">
+                Avg signup → funded: <b>{fundDays.length ? `${num(avgFundDays)} days` : "–"}</b>
+                {fundDays.length > 0 && (
+                  <span className="text-muted">
+                    {" "}
+                    (median {num(medFundDays)}, {fundDays.length} funded)
+                  </span>
+                )}
+              </span>
             </div>
             <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_320px]">
               <FunnelTable rows={cohRows.map((r) => ({ ...r, key: cohortLabel(r.key) }))} total={cohTotal} first="Cohort" />
