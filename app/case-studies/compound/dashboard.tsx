@@ -595,6 +595,8 @@ export function Dashboard() {
               ))}
             </div>
           </Section>
+
+          <p className="border-t border-line py-20 text-center text-5xl font-semibold tracking-tight md:text-6xl">Thanks for reading :)</p>
         </main>
 
         <Panel a={a} set={set} m={m} />
